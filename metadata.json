@@ -1,0 +1,7 @@
+{
+  "name": "IndiaAQ - National Air Quality Intelligence Platform",
+  "description": "A production-grade national platform for real-time air quality monitoring, health advisories, and citizen intelligence across India.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
